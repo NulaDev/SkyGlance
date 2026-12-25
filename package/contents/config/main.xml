@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="locationName" type="String"><default></default></entry>
+    <entry name="latitude" type="String"><default></default></entry>
+    <entry name="longitude" type="String"><default></default></entry>
+    <entry name="useFahrenheit" type="Bool"><default>false</default></entry>
+    <entry name="updateMinutes" type="Int"><default>15</default></entry>
+  </group>
+  <group name="Appearance">
+    <!-- 0 auto, 1 stacked, 2 wide -->
+    <entry name="layoutMode" type="Int"><default>0</default></entry>
+    <!-- 0 widget panel (own, opacity adjustable), 1 Plasma theme frame, 2 none -->
+    <entry name="bgStyle" type="Int"><default>0</default></entry>
+    <!-- 0 Plasma theme color, 1 custom -->
+    <entry name="bgColorMode" type="Int"><default>0</default></entry>
+    <entry name="bgColor" type="Color"><default>#1a1b26</default></entry>
+    <entry name="bgOpacity" type="Int"><default>70</default></entry>
+    <entry name="cornerRadius" type="Int"><default>14</default></entry>
+    <entry name="panelBorder" type="Bool"><default>true</default></entry>
+    <entry name="panelShadow" type="Bool"><default>false</default></entry>
+    <entry name="tileOpacity" type="Int"><default>7</default></entry>
+    <!-- 0 theme, 1 light, 2 dark, 3 auto from wallpaper -->
+    <entry name="textColorMode" type="Int"><default>0</default></entry>
+    <entry name="textShadow" type="Bool"><default>false</default></entry>
+    <entry name="dimSecondary" type="Bool"><default>false</default></entry>
+    <entry name="secondaryOpacity" type="Int"><default>70</default></entry>
+    <!-- 0 auto, 1 = 2 columns, 2 = 3 columns, 3 = 4 columns -->
+    <entry name="tileColumns" type="Int"><default>0</default></entry>
+    <entry name="animations" type="Bool"><default>true</default></entry>
+  </group>
+  <group name="Display">
+    <entry name="showLocation" type="Bool"><default>true</default></entry>
+    <entry name="showRefresh" type="Bool"><default>true</default></entry>
+    <entry name="showUpdated" type="Bool"><default>true</default></entry>
+    <entry name="showSource" type="Bool"><default>true</default></entry>
+    <entry name="showCondition" type="Bool"><default>true</default></entry>
+    <entry name="showFeelsLike" type="Bool"><default>true</default></entry>
+    <entry name="showHiLo" type="Bool"><default>true</default></entry>
+    <entry name="showStats" type="Bool"><default>true</default></entry>
+    <entry name="showHumidity" type="Bool"><default>true</default></entry>
+    <entry name="showWind" type="Bool"><default>true</default></entry>
+    <entry name="showGusts" type="Bool"><default>false</default></entry>
+    <entry name="showPressure" type="Bool"><default>true</default></entry>
+    <entry name="showDewPoint" type="Bool"><default>false</default></entry>
+    <entry name="showVisibility" type="Bool"><default>false</default></entry>
+    <entry name="showClouds" type="Bool"><default>false</default></entry>
+    <entry name="showPrecipNow" type="Bool"><default>false</default></entry>
+    <entry name="showRainChance" type="Bool"><default>true</default></entry>
+    <entry name="showUv" type="Bool"><default>true</default></entry>
+    <entry name="showAqi" type="Bool"><default>true</default></entry>
+    <entry name="showPollen" type="Bool"><default>false</default></entry>
+    <entry name="showSun" type="Bool"><default>true</default></entry>
+    <!-- 0 arc, 1 bar -->
+    <entry name="sunStyle" type="Int"><default>0</default></entry>
+    <entry name="showMoon" type="Bool"><default>true</default></entry>
+    <entry name="showDaylight" type="Bool"><default>false</default></entry>
+    <entry name="showForecast" type="Bool"><default>true</default></entry>
+    <entry name="showForecastRain" type="Bool"><default>true</default></entry>
+    <!-- 0 hourly, 1 daily -->
+    <entry name="defaultForecast" type="Int"><default>0</default></entry>
+    <entry name="hourCount" type="Int"><default>6</default></entry>
+    <entry name="hourStep" type="Int"><default>1</default></entry>
+    <entry name="dayCount" type="Int"><default>6</default></entry>
+  </group>
+  <group name="Panel">
+    <!-- 0 one line, 1 two lines -->
+    <entry name="panelLayout" type="Int"><default>0</default></entry>
+    <entry name="panelFontScale" type="Int"><default>100</default></entry>
+    <entry name="panelShowIcon" type="Bool"><default>true</default></entry>
+    <entry name="panelShowTemp" type="Bool"><default>true</default></entry>
+    <entry name="panelShowCondition" type="Bool"><default>false</default></entry>
+    <entry name="panelShowFeels" type="Bool"><default>false</default></entry>
+    <entry name="panelShowHiLo" type="Bool"><default>false</default></entry>
+    <entry name="panelShowHumidity" type="Bool"><default>false</default></entry>
+    <entry name="panelShowWind" type="Bool"><default>false</default></entry>
+    <entry name="panelShowRain" type="Bool"><default>false</default></entry>
+    <entry name="panelShowUv" type="Bool"><default>false</default></entry>
+    <entry name="panelShowAqi" type="Bool"><default>false</default></entry>
+    <entry name="panelColored" type="Bool"><default>true</default></entry>
+    <entry name="panelSeparators" type="Bool"><default>true</default></entry>
+    <entry name="popupWidth" type="Int"><default>20</default></entry>
+    <entry name="popupHeight" type="Int"><default>28</default></entry>
+  </group>
+</kcfg>

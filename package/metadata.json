@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "NulaDev"
+            }
+        ],
+        "Category": "Environment and Weather",
+        "Description": "Compact weather widget powered by Open-Meteo",
+        "Icon": "weather-few-clouds",
+        "Id": "io.github.nuladev.skyglance",
+        "License": "GPL-3.0-only",
+        "Name": "SkyGlance Weather",
+        "Version": "7.7",
+        "Website": "https://github.com/NulaDev/SkyGlance"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
